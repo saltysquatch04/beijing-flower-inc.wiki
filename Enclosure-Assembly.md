@@ -24,6 +24,7 @@
 
 4. **Insert camera**  
    Place the camera into the camera hole from the inside of the case. 
+
 > [!NOTE]
 > This step can be tricky—be patient for proper alignment. 
  
