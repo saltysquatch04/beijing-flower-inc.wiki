@@ -1,3 +1,72 @@
+The firmware runs on the XIAO ESP32-S3 Sense and is responsible for capturing photos,
+uploading them to the backend, and managing deep sleep scheduling. It is written in C++
+using the Arduino framework.
+
+***
+
+## Source Files
+
+| File | Responsibility |
+|---|---|
+| `camera_init.cpp` | Camera hardware initialization, sensor settings, autofocus, weather-adaptive exposure |
+| `photo_capture_and_send.cpp` | Frame capture and chunked HTTPS multipart POST to n8n webhook |
+| `sleep_logic.cpp` | Deep sleep scheduling based on sunrise/sunset and 10-minute capture intervals |
+| `time_utils.cpp` | NTP time sync and timestamp formatting |
+| `wifi_init.cpp` | Wi-Fi connection |
+| `logger.cpp` | Serial and in-memory log buffer; SD card log saving |
+| `camera_system.h` | Shared function declarations and the global `logBuffer` |
+
+***
+
+## Startup Sequence
+
+On each wake from deep sleep, the firmware runs `setup()` once and `loop()` once before
+entering deep sleep again. The execution order is:
+
+**`setup()`**
+1. Connect to Wi-Fi (`initWiFi()`)
+2. Initialize and configure the camera — including fetching weather data for
+   exposure adjustment (`camera_init()`)
+
+**`loop()`**
+
+3. Sync time via NTP and get current timestamp (`initTime()`, `getTimeStruct()`, `formatTimestamp()`)
+4. Capture photo and POST to n8n webhook (`capturePhotoAndSendData()`)
+5. Calculate sleep duration based on sunrise/sunset (`setSleepSchedule()`)
+6. Mount SD card and save log file (`saveToSDCard()`)
+7. Clear log buffer (`clearLog()`)
+8. Configure timer wakeup and enter deep sleep (`esp_deep_sleep_start()`)
+
+***
+
+## Sleep Scheduling
+
+The firmware uses the [Sunrise-Sunset API](https://sunrise-sunset.org/api) to fetch
+daily sunrise and sunset times for the device's location. During daytime, it sleeps
+until the next 10-minute clock boundary (e.g., waking at :00, :10, :20...). At night,
+it sleeps until the following sunrise. If the API is unavailable, it falls back to a
+hardcoded window of 08:00–17:00.
+
+***
+
+## Image Upload
+
+Photos are sent to the n8n webhook as a multipart/form-data HTTPS POST request
+containing the JPEG image and a timestamp field. The image is transmitted in 512-byte
+chunks with up to 3 retries per chunk. The firmware waits up to 15 seconds for a server
+response before closing the connection.
+
+***
+
+## Logging
+
+All log messages are written to the Serial monitor and accumulated in a global
+`logBuffer` string defined in `logger.cpp`. After each capture cycle, the log is saved
+to the SD card as a `.txt` file named after the current timestamp, then cleared before
+deep sleep.
+
+***
+
 ## Flashing
 
 ### Prerequisites
