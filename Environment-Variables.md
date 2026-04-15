@@ -8,4 +8,5 @@ For configuration steps, see the Deployment Plan.
 | `DB_PASS` | Database password |
 | `DB_NAME` | Name of the database |
 
-> **Note:** Variable values are defined in `.env` at the web root and are blocked > from public access via `.htaccess`. Never commit the `.env` file to version control.
+> [!NOTE]
+> Variable values are defined in `.env` at the web root and are blocked > from public access via `.htaccess`. Never commit the `.env` file to version control.
