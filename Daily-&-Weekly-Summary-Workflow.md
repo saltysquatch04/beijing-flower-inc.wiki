@@ -1,5 +1,3 @@
-**
-# Daily & Weekly Summary Workflow
 ## Introduction
 They are the system’s secondary workflows. They run on schedules and summarize daily and weekly analyses based on the data stored in the database. They are mainly used for record recapping and trend monitoring.
   
