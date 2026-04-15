@@ -1,5 +1,3 @@
-## Apache2 Web Root Directory Structure
-
 The document root for the cut flowers monitoring service is `/var/www/html/`. This directory contains the web-accessible application files and supporting assets used by the Apache2 service. The Apache2 virtual host is configured to serve `views/loginpage.php` as the application entry point.
 
 ```text
