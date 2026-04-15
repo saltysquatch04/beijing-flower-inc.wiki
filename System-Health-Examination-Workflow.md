@@ -1,5 +1,3 @@
-# System Health Examination Workflow
-
 ## Introduction
 This is the system’s additional flow of monitoring camera and the General Workflow’s health.
   
