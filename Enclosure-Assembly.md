@@ -11,8 +11,8 @@
 ## Steps
 
 1. **Prepare components**  
-   Make sure the antenna is connected to the ESP32-S3 board and the camera’s ribbon cable is attached to the expansion board.  
-   ![Step 1: Prepare Components](images/step1_prepare-components.jpg)
+   Make sure the antenna is connected to the ESP32-S3 board and the camera’s ribbon cable is attached to the expansion board. 
+   <img src="images/step1_prepare-components.jpg" alt="Step 1: Prepare Components" style="width:40%; height:auto;">
 
 2. **Connect boards**  
    Attach the expansion board to the ESP32-S3 board.  
