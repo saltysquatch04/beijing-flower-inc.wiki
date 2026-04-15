@@ -45,6 +45,7 @@ config.jpeg_quality = 4;
 This value ranges from **0** (highest quality, largest file) to **63** (lowest quality,
 smallest file).
 
+> [!NOTE]
 > **A value of `4` is recommended.** Going below this drastically increases frame buffer size, risking memory allocation failures in PSRAM, and provides no meaningful quality improvement for LLM analysis.
 
 ---
