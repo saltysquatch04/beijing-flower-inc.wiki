@@ -38,7 +38,8 @@
 
 7. **Adjust antenna position**  
    Rotate the antenna cable toward the wall of the case and gently push the boards farther down.  
-   > **Note:** This step is difficult—if skipped, the case can still close, but the antenna fit may be tighter.  
+   > **Note:** This step is difficult—if skipped, the case can still close, but the antenna fit may be tighter. 
+ 
    ![Step 7: Adjust Antenna](images/step7_adjust-antenna.png)
 
 8. **Connect power**  
