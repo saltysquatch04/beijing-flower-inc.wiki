@@ -24,10 +24,7 @@
 
 4. **Insert camera**  
    Place the camera into the camera hole from the inside of the case. 
-   
-> [!NOTE]
-> This step can be tricky—be patient for proper alignment. 
-
+   > **Note:** This step can be tricky—be patient for proper alignment.
    ![Step 4: Insert Camera](images/step4_insert-camera.png)
 
 5. **Align boards**  
@@ -40,8 +37,7 @@
 
 7. **Adjust antenna position**  
    Rotate the antenna cable toward the wall of the case and gently push the boards farther down.  
-> [!NOTE]
-> This step is difficult—if skipped, the case can still close, but the antenna fit may be tighter.  
+   > **Note:** This step is difficult—if skipped, the case can still close, but the antenna fit may be tighter.  
    ![Step 7: Adjust Antenna](images/step7_adjust-antenna.png)
 
 8. **Connect power**  
