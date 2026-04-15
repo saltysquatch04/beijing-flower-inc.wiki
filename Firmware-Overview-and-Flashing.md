@@ -108,7 +108,8 @@ your location. Update the same lat/lng values in this file:
 #define LOCATION_LNG -77.6088  // Replace with your longitude
 ```
 
-> **Note:** Both `camera_init.cpp` and `sleep_logic.cpp` require coordinates — make
+> [!NOTE]
+> Both `camera_init.cpp` and `sleep_logic.cpp` require coordinates — make
 > sure to update both files. Using mismatched or default coordinates will cause
 > incorrect exposure settings and wrong sleep/wake times for your location.
 
@@ -166,6 +167,7 @@ with the correct port (e.g. `COM3` on Windows or `/dev/ttyUSB0` on Linux/macOS):
 python -m esptool --chip esp32s3 --port YOUR_COM_PORT erase-flash
 ```
 
+> [!NOTE]
 > **Prerequisites:** Python and `esptool` must be installed before running this command.
 > Install esptool with: `pip install esptool`
 
