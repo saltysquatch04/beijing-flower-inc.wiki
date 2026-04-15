@@ -1,5 +1,3 @@
-## Environment Variables
-
 The application uses the following environment variables for database connectivity.
 For configuration steps, see the Deployment Plan.
 
