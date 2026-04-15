@@ -1,7 +1,7 @@
 # Introduction
 This is the system’s primary workflow. It is triggered when the camera delivers the captured image, stores the relevant data, runs the analysis process, and notifies users when dehydration occurs.
 
-![alt text](wiki-images/general-workflow.png)
+![alt text](images/general-workflow.png)
   
 ## High-level execution
   
