@@ -1,5 +1,3 @@
-# Hardware Specifications
-
 This page documents the hardware specifications for the Beijing cut flower monitoring system.
 
 ## Active Components
