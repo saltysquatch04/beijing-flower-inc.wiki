@@ -31,8 +31,8 @@ Contains all rendered page files that make up the application's user-facing inte
 ### `logo/`
 Stores branding assets such as the project logo used by the web interface.
 
-## Notes
 
+> [!NOTE]
 - The web root is `/var/www/html/`, which serves as the main public directory for the Apache2-hosted application.
 - There is no `index.php` in the root; Apache2 is configured to route directly to `views/loginpage.php` as the entry point.
 - Keeping assets separated by type improves maintainability and makes the project easier to navigate.
