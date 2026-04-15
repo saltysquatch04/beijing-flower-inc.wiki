@@ -24,11 +24,9 @@
 
 4. **Insert camera**  
    Place the camera into the camera hole from the inside of the case. 
-
 > [!NOTE]
 > This step can be tricky—be patient for proper alignment. 
- 
-   ![Step 4: Insert Camera](images/step4_insert-camera.png)
+   &nbsp;&nbsp;&nbsp;&nbsp;![Step 4: Insert Camera](images/step4_insert-camera.png)
 
 5. **Align boards**  
    Position the ESP32-S3 and expansion board with the rails inside the case.  
