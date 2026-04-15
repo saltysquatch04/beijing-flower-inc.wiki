@@ -1,3 +1,10 @@
+## User Documentation
+- [[Overview]]
+- [[Accessing the App]]
+- [[Reading the Dashboard]]
+- [[Viewing Photo History]]
+- [[Email Notifications]]
+
 ## System Documentation
 
 ### Hardware
