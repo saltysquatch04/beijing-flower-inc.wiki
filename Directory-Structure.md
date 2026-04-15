@@ -33,9 +33,9 @@ Stores branding assets such as the project logo used by the web interface.
 
 
 > [!NOTE]
-- The web root is `/var/www/html/`, which serves as the main public directory for the Apache2-hosted application.
-- There is no `index.php` in the root; Apache2 is configured to route directly to `views/loginpage.php` as the entry point.
-- Keeping assets separated by type improves maintainability and makes the project easier to navigate.
-- Reusable components are placed in `includes/` to reduce duplication across pages.
-- Static assets such as stylesheets, scripts, images, and logos are grouped into dedicated directories for organization.
-- The `/var/www/html/` web root is not currently managed by a version control system. Files are updated manually by copying new code directly to the server. For update procedures, see the Deployment Plan.
+> - The web root is `/var/www/html/`, which serves as the main public directory for the Apache2-hosted application.
+> - There is no `index.php` in the root; Apache2 is configured to route directly to `views/loginpage.php` as the entry point.
+> - Keeping assets separated by type improves maintainability and makes the project easier to navigate.
+> - Reusable components are placed in `includes/` to reduce duplication across pages.
+> - Static assets such as stylesheets, scripts, images, and logos are grouped into dedicated directories for organization.
+> - The `/var/www/html/` web root is not currently managed by a version control system. Files are updated manually by copying new code directly to the server. For update procedures, see the Deployment Plan.
