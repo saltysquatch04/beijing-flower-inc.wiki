@@ -14,7 +14,10 @@
 - [[Enclosure Assembly]]
 
 ### Backend (n8n)
-- [[Backend Overview]]
+- [[General Workflow]]
+- [[Daily & Weekly Summary Workflow]]
+- [[System Health Examination Workflow]]
+- [[AI Prompts]]
 
 ### Database (MySQL)
 - [[Database Overview]]
