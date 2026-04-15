@@ -1,5 +1,3 @@
-# Camera Configuration
-
 The camera is initialized in `camera_system.cpp` inside the `camera_init()` function.
 Most settings are fixed for optimal image quality, but resolution and JPEG quality
 can be adjusted if needed.
