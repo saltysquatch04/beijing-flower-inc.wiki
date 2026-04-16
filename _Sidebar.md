@@ -1,3 +1,5 @@
+## [[Home]]
+
 ## User Documentation
 - [[Accessing the App]]
 - [[Reading the Dashboard]]
