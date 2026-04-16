@@ -1,4 +1,4 @@
-# Disclaimer
+## Disclaimer
 
 New users must create an account before logging in. Returning users with existing credentials may proceed directly to the login screen.
 
@@ -24,7 +24,7 @@ To register, the following fields are required:
 Upon submitting the form via the **"Create Account"** button, the user is redirected to the login page, where they may sign in using their new credentials.
 
 **Example of a new account:**
-> (Include example details or screenshot here.)
+![account_example](images/account_creation.png)
 
 ---
 
