@@ -3,6 +3,7 @@
 - [[Reading the Dashboard]]
 - [[Viewing Photo History]]
 - [[Email Notifications]]
+- [[Account Settings]]
 
 ## System Documentation
 
