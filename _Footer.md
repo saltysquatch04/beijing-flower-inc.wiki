@@ -1,5 +1,4 @@
 ---
-
 <p align="center">
   <img src="images/Beijing_Logo.png" alt="Project Logo" width="80">
 </p>
