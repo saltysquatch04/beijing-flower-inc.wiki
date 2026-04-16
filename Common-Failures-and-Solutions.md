@@ -1,5 +1,3 @@
-# Common Failures and Solutions
-
 ## Camera Capture Failure
 | Item | Detail |
 |--|--|
