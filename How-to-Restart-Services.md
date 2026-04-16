@@ -1,5 +1,3 @@
-# Restarting Services
-
 ## Restarting the ESP32
       
 The ESP32 restarts itself automatically after each deep sleep cycle. If the device appears stuck or unresponsive:
