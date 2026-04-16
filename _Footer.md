@@ -1,7 +1,7 @@
 ---
 
 <p align="center">
-  <img src="images/logo-placeholder.png" alt="Project Logo" width="80">
+  <img src="images/Beijing_Logo.png" alt="Project Logo" width="80">
 </p>
 
 <p align="center">
