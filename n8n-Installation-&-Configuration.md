@@ -125,7 +125,7 @@ and turn it on using the toggle in the top right corner of the workflow editor.
 
 ## Checklist
 
-Do not proceed to [[Azure OpenAI GPT-4.1 Setup]] until every item below is complete.
+Do not proceed to [[System Integration & Verification]] until every item below is complete.
 
 - [ ] Docker installed and running
 - [ ] Docker Compose file created with all placeholders filled in and container started
