@@ -1,7 +1,7 @@
 ## [[Home]]
 
 ## Deployment Plan
-- [[Deployment Plan | Overview & Roles]]
+- [[Overview & Roles]]
 - [[Prerequisites & Environment Setup]]
 - [[VM & OS Configuration]]
 - [[Apache2 Installation & Configuration]]
