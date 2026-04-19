@@ -94,10 +94,10 @@ For n8n Send Email credential documentation refer to:
 
 | Field            | Value |
 |------------------|-------|
-| API Key          | Refer to [[]] for API key generation|
-| Resource Name    | Refer to [[]] for Resource Name |
-| API Version      | Refer to [[]] for API Version |
-| Endpoint         | Refer to [[]] for Endpoint |
+| API Key          | Refer to [[Azure OpenAI GPT-4.1 Setup]] for API key generation|
+| Resource Name    | Refer to [[Azure OpenAI GPT-4.1 Setup]] for Resource Name |
+| API Version      | Refer to [[Azure OpenAI GPT-4.1 Setup]] for API Version |
+| Endpoint         | Refer to [[Azure OpenAI GPT-4.1 Setup]] for Endpoint |
 | Allowed HTTP Request Domains | All |
 
 ### All Database Nodes — MySQL Account
