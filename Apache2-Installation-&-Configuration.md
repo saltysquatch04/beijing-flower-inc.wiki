@@ -167,7 +167,7 @@ Do not proceed to [[Frontend File Deployment]] until every item below is complet
 - [ ] Install Apache2 and confirm it is running with `systemctl status apache2`
 - [ ] Update `ports.conf` to listen on `[APACHE_PORT]`
 - [ ] Disable the default site and create the application virtual host
-- [ ] Create the document root at `/var/www/<project>` with correct ownership
+- [ ] Create the document root at `/var/www/html` with correct ownership
 - [ ] Create the `.env` file with all required values filled in
 - [ ] Create the `.htaccess` file in the document root
 - [ ] Run `sudo apache2ctl configtest` and confirm `Syntax OK`
