@@ -1,5 +1,18 @@
 ## [[Home]]
 
+## Deployment Plan
+- [[Deployment Plan | Overview & Roles]]
+- [[Prerequisites & Environment Setup]]
+- [[VM & OS Configuration]]
+- [[Apache2 Installation & Configuration]]
+- [[Frontend File Deployment]]
+- [[MySQL Installation & Database Setup]]
+- [[n8n Installation & Configuration]]
+- [[Azure OpenAI GPT-4.1 Setup]]
+- [[System Integration & Verification]]
+- [[Backout Plan]]
+- [[Training & Handoff]]
+
 ## User Documentation
 - [[Accessing the App]]
 - [[Reading the Dashboard]]
