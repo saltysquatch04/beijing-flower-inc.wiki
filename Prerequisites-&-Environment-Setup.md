@@ -31,7 +31,9 @@ Confirm with your infrastructure team if you do not manage the firewall yourself
 - Clone the repository to the VM, or confirm your deploy key or credentials are ready if the repository is private
 
 > **Repo URL:** `https://github.com/saltysquatch04/beijing-flower-inc/`
+
 > **Target branch:** `main`
+
 > **Clone command:** `git clone https://github.com/saltysquatch04/beijing-flower-inc/`
 
 ## Azure Requirements
