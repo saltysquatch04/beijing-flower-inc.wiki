@@ -10,7 +10,7 @@ If any prerequisite cannot be met, stop and resolve it before continuing.
   - CPU: 2 vCPU (minimum)
   - RAM: 8GB (minimum)
   - Disk: 100GB available
-- Ensure the VM has a **static IP or hostname assigned** — required for Apache `ServerName` and n8n `WEBHOOK_URL` configuration
+- Ensure the VM has a **static IP or hostname assigned**. Required for Apache `ServerName` and n8n `WEBHOOK_URL` configuration
 
 ## Network & Firewall
 
