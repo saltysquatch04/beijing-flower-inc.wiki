@@ -59,9 +59,6 @@ Update the file to match the following, replacing all placeholders with the corr
         AllowOverride All
         Require all granted
     </Directory>
-
-    ErrorLog ${APACHE_LOG_DIR}/<project>_error.log
-    CustomLog ${APACHE_LOG_DIR}/<project>_access.log combined
 </VirtualHost>
 ```
 
