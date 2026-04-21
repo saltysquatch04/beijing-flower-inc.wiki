@@ -39,9 +39,9 @@ Run the provided SQL script to create the database and tables. Use one of the fo
 **Option 1 — Source the file directly:**
 
 ```sql
-SOURCE /filepath/TeamBeijingDBTestTableCreation.sql
+SOURCE /opt/<project>/backend/mySQL/database_creation.sql
 ```
 
 **Option 2 — Manual paste:**
-Copy the contents of `TeamBeijingDBTestTableCreation.sql` and paste them
+Copy the contents of `database_creation.sql` and paste them
 directly into the MySQL terminal.
