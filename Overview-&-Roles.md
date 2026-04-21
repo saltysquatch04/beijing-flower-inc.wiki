@@ -64,7 +64,7 @@ GPT-4.1. The system runs on an Ubuntu 22.04 virtual machine.
 | DB Initialization Script | `/backend/database_creation.sql`        |
 | Frontend Files         | `/frontend/`                    |
 
-- **Repository:** `[https://github.com/<org>/<repo>](https://github.com/saltysquatch04/beijing-flower-inc)`
+- **Repository:** `https://github.com/saltysquatch04/beijing-flower-inc`
 - **Target Branch:** `main`
 
 ***
