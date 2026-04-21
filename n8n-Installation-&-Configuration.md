@@ -24,11 +24,11 @@ services:
     ports:
       - "[Your Custom Port]:5678"
     environment:
-      - N8N_HOST=[Your n8n host] 
+      - N8N_HOST=[Your n8n host] #ex. n8n.example.com
       - N8N_PORT=5678
       - N8N_PROTOCOL=http #https if you have that configured
       - N8N_FILE_WATCH_USE_POLLING=true
-      - WEBHOOK_URL=[Your webhook URL]
+      - WEBHOOK_URL=[Your webhook URL] #https://n8n.example.com/
       - N8N_PATH=/
       - N8N_LISTEN_ADDRESS=0.0.0.0
     volumes:
