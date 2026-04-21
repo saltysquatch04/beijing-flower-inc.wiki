@@ -1,5 +1,5 @@
 This document describes the full deployment process for the Cut Flowers Monitoring project. It is intended
-for the personnel responsible for installation and configuration — **not the development team**.
+for the personnel responsible for installation and configuration.
 Read through the entire plan before executing any steps. Do not skip sections.
 
 ***
@@ -8,9 +8,6 @@ Read through the entire plan before executing any steps. Do not skip sections.
 Team Beijing's Cut Flower Monitoring is a web-based application consisting of a frontend served via Apache2,
 a MySQL database backend, and an n8n workflow automation engine integrated with Azure OpenAI
 GPT-4.1. The system runs on an Ubuntu 22.04 virtual machine.
-
-The development team will **not** be performing the deployment. All necessary configuration
-details are documented in the pages below. 
 
 ***
 
